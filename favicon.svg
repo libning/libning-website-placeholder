@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="boltg" x1="0" y1="32.5" x2="24.422" y2="36.2572" gradientUnits="userSpaceOnUse">
+      <stop offset="0.25" stop-color="#F1BF00"/>
+      <stop offset="0.5" stop-color="#4AA9F8"/>
+      <stop offset="0.75" stop-color="#705CFF"/>
+      <stop offset="1" stop-color="#011190"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="22" fill="#0F0F11"/>
+  <g transform="translate(37.1 8.08) scale(1.29)">
+    <path fill="url(#boltg)" d="M0 37.5431L13.9334 0V30.2586H20L6.34652 65V37.5431H0Z"/>
+  </g>
+</svg>
