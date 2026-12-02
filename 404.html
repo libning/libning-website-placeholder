@@ -73,6 +73,8 @@
     /* On a phone, everything sized to the screen's width, not the hero's minimums, and the headline on two balanced
        lines: "Get ready for / the flash." */
     @media (max-width: 600px) {
+      /* The glow wider than the screen, so it wraps the logo, the headline and the email as on a wide screen */
+      body::before { width: min(160vw, 820px); }
       .logo { width: clamp(170px, 58vw, 280px); }
       .teaser { font-size: clamp(16px, 4.6vw, 20px); }
       h1 { max-width: 16ch; font-size: clamp(28px, 9vw, 40px); }
