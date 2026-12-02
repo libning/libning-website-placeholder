@@ -70,8 +70,14 @@
     .logo { display: block; width: clamp(150px, min(34vw, 22vh), 300px); height: auto; filter: drop-shadow(0 12px 44px rgba(112, 92, 255, .4)); }
     .teaser { margin: 0 0 calc(-.6 * clamp(20px, 5vh, 80px)); font: 400 clamp(15px, min(2.2vw, 1.9vh), 20px)/1.5 var(--font-sans); color: var(--text); }
     h1 { margin: 0; font: 500 clamp(24px, min(6vw, 4.2vh), 52px)/1.14 var(--font-mono); letter-spacing: -.02em; text-wrap: balance; }
-    /* On a phone, two balanced lines: "Get ready for / the flash." */
-    @media (max-width: 600px) { h1 { max-width: 16ch; } }
+    /* On a phone, everything sized to the screen's width, not the hero's minimums, and the headline on two balanced
+       lines: "Get ready for / the flash." */
+    @media (max-width: 600px) {
+      .logo { width: clamp(170px, 58vw, 280px); }
+      .teaser { font-size: clamp(16px, 4.6vw, 20px); }
+      h1 { max-width: 16ch; font-size: clamp(28px, 9vw, 40px); }
+      main > a { font-size: clamp(15px, 4.1vw, 17px); }
+    }
 
     /* A word in the brand gradient, as "native" in the landing page's headline */
     .brand {
